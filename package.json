@@ -1,0 +1,36 @@
+{
+  "name": "agent-monitoring",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Lightweight infrastructure monitoring agent for Malaikat Biru",
+  "type": "module",
+  "main": "src/main.js",
+  "scripts": {
+    "dev": "node --watch --env-file=.env src/main.js",
+    "start": "node --env-file-if-exists=.env src/main.js",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "node --test",
+    "check": "pnpm lint && pnpm format:check && pnpm test"
+  },
+  "engines": {
+    "node": ">=24.0.0 <25"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "helmet": "^9.0.0",
+    "pino": "^10.4.0",
+    "pino-http": "^11.0.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0",
+    "pino-pretty": "^13.2.0",
+    "prettier": "^3.10.2",
+    "supertest": "^7.3.2"
+  }
+}

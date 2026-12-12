@@ -1,0 +1,8 @@
+node_modules/
+pnpm-lock.yaml
+data/
+coverage/
+logs/
+.env
+.env.*
+!.env.example
